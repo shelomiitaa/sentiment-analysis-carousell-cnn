@@ -1,0 +1,29 @@
+# Model pretrained FastText (terlalu besar untuk GitHub, max 100MB per file)
+*.bin
+*.bin.gz
+cc.id.300.*
+
+# File model hasil training (opsional, bisa besar)
+*.h5
+*.keras
+
+# Cache Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# File sistem
+.DS_Store
+Thumbs.db
+
+# Output gambar (opsional — hapus baris ini kalau kamu MAU upload hasil grafik/wordcloud)
+# *.png
+
+# File data mentah berukuran besar (sesuaikan dengan kebijakan dosen pembimbingmu)
+# *.xlsx
+# *.csv
